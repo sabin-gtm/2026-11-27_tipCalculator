@@ -1,0 +1,44 @@
+body {
+    background-color: rgba(240, 240, 240, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    border-radius: 10px;
+    height: 50vh;
+    width: 50vw;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#billAmount, #tipPercentage {
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+}
+
+#calculateBtn {
+    width: 100%;
+    height: 30px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.billInput, .tipInput {
+    margin-bottom: 20px;
+}
+
+span {
+    font-size: 20px;
+    font-weight: bold;
+}
